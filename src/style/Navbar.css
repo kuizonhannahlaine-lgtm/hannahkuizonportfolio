@@ -1,0 +1,267 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: #094b10;
+  color: white;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 999;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.logo {
+  color: white;
+}
+
+/* Hamburger button */
+.hamburger {
+  cursor: pointer;
+}
+
+.bar1,
+.bar2,
+.bar3 {
+  width: 35px;
+  height: 5px;
+  background: rgba(10, 20, 15, 0.85); backdrop-filter: blur(15px);
+  margin: 6px 0;
+}
+
+/* Overlay */
+.overlay {
+  height: 0%;
+  width: 100%;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  background-color: rgba(0, 0, 0, 0.92);
+  overflow-y: hidden;
+  transition: 0.5s;
+}
+
+.overlay-content {
+  position: relative;
+  top: 12%;
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: 0 30px 50px;
+}
+
+.overlay a {
+  color: #818181;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.overlay a:hover {
+  color: #f1f1f1;
+}
+
+.closebtn {
+  position: absolute;
+  top: 20px;
+  right: 45px;
+  font-size: 60px;
+}
+
+.overlay-content .nav-link {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 20px;
+  font-size: 30px;
+  color: #818181;
+  text-decoration: none;
+  transition: 0.3s;
+  border-radius: 12px;
+}
+
+.overlay-content .nav-link:hover {
+  color: #f1f1f1;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.nav-label {
+  text-align: left;
+}
+
+.burger-icon {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 36px;
+  height: 28px;
+  flex-shrink: 0;
+}
+
+.burger-icon span {
+  display: block;
+  height: 3px;
+  border-radius: 3px;
+  background: #818181;
+  transition: background 0.3s;
+}
+
+.nav-link:hover .burger-icon span {
+  background: #f1f1f1;
+}
+
+.burger-hotdog span:nth-child(1) {
+  width: 100%;
+}
+
+.burger-hotdog span:nth-child(2) {
+  width: 100%;
+}
+
+.burger-hotdog span:nth-child(3) {
+  width: 100%;
+}
+
+.burger-oreo span:nth-child(1) {
+  width: 55%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.burger-oreo span:nth-child(2) {
+  width: 100%;
+}
+
+.burger-oreo span:nth-child(3) {
+  width: 55%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.burger-cheeseburger span:nth-child(1) {
+  width: 100%;
+  margin-left: auto;
+}
+
+.burger-cheeseburger span:nth-child(2) {
+  width: 70%;
+  margin-left: auto;
+}
+
+.burger-cheeseburger span:nth-child(3) {
+  width: 45%;
+  margin-left: auto;
+}
+
+.burger-fries {
+  align-items: center;
+}
+
+.burger-fries span:nth-child(1) {
+  width: 60%;
+}
+
+.burger-fries span:nth-child(2) {
+  width: 100%;
+}
+
+.burger-fries span:nth-child(3) {
+  width: 60%;
+}
+
+.burger-stairs span:nth-child(1) {
+  width: 40%;
+}
+
+.burger-stairs span:nth-child(2) {
+  width: 70%;
+}
+
+.burger-stairs span:nth-child(3) {
+  width: 100%;
+}
+
+.burger-strawberry span:nth-child(1) {
+  width: 100%;
+}
+
+.burger-strawberry span:nth-child(2) {
+  width: 70%;
+}
+
+.burger-strawberry span:nth-child(3) {
+  width: 40%;
+}
+
+.burger-kebab {
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.burger-kebab span {
+  width: 5px !important;
+  height: 5px !important;
+  border-radius: 50% !important;
+}
+
+.burger-candybox {
+  display: grid !important;
+  grid-template-columns: repeat(3, 8px);
+  grid-template-rows: repeat(2, 8px);
+  gap: 4px;
+  width: 36px;
+  height: 28px;
+  align-content: center;
+}
+
+.burger-candybox span,
+.burger-candybox span:nth-child(1),
+.burger-candybox span:nth-child(2),
+.burger-candybox span:nth-child(3) {
+  width: 8px !important;
+  height: 8px !important;
+  border-radius: 50% !important;
+  background: #818181;
+}
+
+.burger-cake span:nth-child(1) {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  margin: 0 auto 4px;
+}
+
+.burger-cake span:nth-child(2) {
+  width: 100%;
+}
+
+.burger-cake span:nth-child(3) {
+  width: 100%;
+}
+
+.burger-chocolate {
+  display: grid !important;
+  grid-template-columns: repeat(3, 9px);
+  grid-template-rows: repeat(2, 9px);
+  gap: 3px;
+  width: 36px;
+  height: 28px;
+  align-content: center;
+}
+
+.burger-chocolate span,
+.burger-chocolate span:nth-child(1),
+.burger-chocolate span:nth-child(2),
+.burger-chocolate span:nth-child(3) {
+  width: 9px !important;
+  height: 9px !important;
+  border-radius: 2px !important;
+  background: #818181;
+}
